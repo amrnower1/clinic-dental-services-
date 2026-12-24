@@ -1,1 +1,235 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Nabd Digital | Healthcare technology for clinics</title>
+<meta name="claude:search" content="A bilingual Arabic and English demo landing page for Nabd Digital, a fictional healthcare technology company for clinics in Egypt. It presents website development, digital medical forms, QR patient solutions, AI and WhatsApp automation, three package prices and a contact form that prepares a message.">
+<style>
+:root{--bg:#f6faf9;--card:#fff;--ink:#0c2f36;--muted:#53696d;--line:#d3e3e1;--brand:#0e5a63;--on:#fff;--soft:#e0f1ee;color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#081d22;--card:#0f2a30;--ink:#e8f5f3;--muted:#9fbab9;--line:#23454b;--brand:#63d6bd;--on:#062a25;--soft:#123a3d;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#081d22;--card:#0f2a30;--ink:#e8f5f3;--muted:#9fbab9;--line:#23454b;--brand:#63d6bd;--on:#062a25;--soft:#123a3d;color-scheme:dark}
+*{box-sizing:border-box;margin:0}
+:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-behavior:smooth;scroll-padding-top:calc(70px + env(safe-area-inset-top,0px))}
+body{background:var(--bg);color:var(--ink);font:16px/1.65 -apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:1040px;margin:auto;padding:0 20px}
+header{position:sticky;top:env(safe-area-inset-top,0px);background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
+header .wrap{display:flex;justify-content:space-between;align-items:center;min-height:62px}
+.logo{font-weight:800;font-size:1.15rem;color:inherit;text-decoration:none}
+nav{display:flex;gap:18px;align-items:center}
+nav a{color:var(--muted);text-decoration:none;display:none}
+button,.btn{font:inherit;font-weight:700;border:1px solid var(--brand);border-radius:99px;padding:10px 20px;cursor:pointer;background:var(--brand);color:var(--on);text-decoration:none;display:inline-block}
+.ghost{background:transparent;color:var(--brand)}
+section{padding:56px 0}
+h1{font-size:clamp(2.1rem,8vw,3.6rem);line-height:1.2}
+h2{font-size:1.7rem;line-height:1.3;margin-bottom:20px}
+p{color:var(--muted)}
+.grid{display:grid;gap:36px}
+.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px}
+.lead{font-size:1.1rem;margin-top:16px;max-width:34em}
+.fine{font-size:.92rem;margin-top:22px}
+.chat{background:var(--soft);border-radius:28px;padding:20px;display:grid;gap:10px}
+.msg{background:var(--card);padding:12px 16px;border-radius:16px;border-start-start-radius:4px;max-width:88%}
+.msg.me{justify-self:end;background:var(--brand);color:var(--on);border-radius:16px;border-end-end-radius:4px}
+.list article{padding:24px 0;border-top:1px solid var(--line)}
+.list h3{font-size:1.15rem}
+.list ul{margin:10px 0 0}
+.ico-wrap{display:grid;place-items:center;width:44px;height:44px;border-radius:14px;background:var(--soft);color:var(--brand);margin-bottom:14px}
+.ico{width:22px;height:22px}
+.pack{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;display:flex;flex-direction:column}
+.pack.best{border:2px solid var(--brand)}
+.pack h3{font-size:1.25rem}
+.pack .tag{margin:2px 0 10px}
+.price{font-size:1.6rem;font-weight:800;color:var(--ink);margin:6px 0 0}
+.per{font-size:.9rem;margin-bottom:14px}
+.pack ul{flex:1;margin:0 0 20px}
+.pack li{margin-bottom:6px}
+.pack .btn{text-align:center}
+ul{padding-inline-start:20px;margin:12px 0 18px}
+.principles{margin:0}
+.principles li{margin-bottom:14px}
+label{display:block;font-weight:700;margin-top:14px}
+input,select,textarea{width:100%;font:inherit;padding:12px;margin-top:4px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}
+:focus-visible{outline:3px solid var(--brand);outline-offset:2px}
+#out{margin-top:14px}
+footer{border-top:1px solid var(--line);padding:24px 0;font-size:.9rem}
+@media(min-width:760px){nav a{display:inline}.two{grid-template-columns:1fr 1fr;align-items:center}.three{grid-template-columns:repeat(3,1fr);gap:18px}.list{display:grid;grid-template-columns:1fr 1fr;column-gap:36px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#home">Nabd Digital</a>
+<nav>
+<a href="#services" data-ar="خدماتنا">Services</a>
+<a href="#packages" data-ar="الباقات">Packages</a>
+<a href="#about" data-ar="من نحن">About</a>
+<a href="#contact" data-ar="تواصل معنا">Contact</a>
+<button id="lang" class="ghost" type="button">العربية</button>
+</nav>
+</div></header>
 
+<main>
+<section id="home"><div class="wrap grid two">
+<div>
+<h1 data-ar="تقنية صحية حديثة للعيادات">Healthcare technology for modern clinics</h1>
+<p class="lead" data-ar="نبض ديجيتال تبني الجانب الرقمي للعيادة: موقع إلكتروني، ونماذج طبية، وتعليمات بكود QR، وتواصل آلي عبر واتساب. نبدأ بعيادات الأسنان في مصر، ونضع خصوصية المريض أولًا.">Nabd Digital builds the digital side of a clinic: a website, medical forms, QR patient instructions and automated WhatsApp messages. We start with dental clinics in Egypt and put patient privacy first.</p>
+<div class="actions">
+<a class="btn" href="#contact" data-ar="اطلب عرضًا تجريبيًا">Request a demo</a>
+<a class="btn ghost" href="#packages" data-ar="شاهد الباقات والأسعار">See packages and prices</a>
+</div>
+</div>
+<div class="chat">
+<div class="msg" data-ar="أهلًا سارة، موعدك غدًا الساعة ٦ مساءً. هل ستحضرين؟">Hi Sara, your visit is tomorrow at 6 pm. Will you make it?</div>
+<div class="msg me" data-ar="نعم، سأحضر">Yes, I’ll be there</div>
+<div class="msg" data-ar="تمام. بعد الزيارة امسحي الكود لقراءة تعليمات العناية.">Great. After your visit, scan the code to read your care instructions.</div>
+<p data-ar="مثال توضيحي ببيانات خيالية">Illustration with fictional data</p>
+</div>
+</div></section>
+
+<section id="services"><div class="wrap">
+<h2 data-ar="خدماتنا">Our services</h2>
+<div class="list">
+<article>
+<span class="ico-wrap"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="14" rx="2"/><path d="M3 9h18M8 21h8M12 18v3"/></svg></span>
+<h3 data-ar="تطوير المواقع">Website development</h3>
+<p data-ar="موقع سريع يعمل على الموبايل بالعربية والإنجليزية، يعرض خدماتك وساعات العمل والموقع.">A fast, mobile-first website in Arabic and English, showing your services, hours and location.</p>
+<ul><li data-ar="صفحات بالعربية والإنجليزية">Arabic and English pages</li><li data-ar="رابط الخريطة ونموذج تواصل">Map link and contact form</li></ul>
+</article>
+<article>
+<span class="ico-wrap"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 3h6v3H9zM9 11h6M9 15h6"/></svg></span>
+<h3 data-ar="النماذج الطبية الرقمية">Digital medical forms</h3>
+<p data-ar="نماذج التاريخ المرضي والموافقة يملؤها المريض على هاتفه قبل الزيارة.">History, consent and intake forms that patients fill in on their phone before the visit.</p>
+<ul><li data-ar="ورق أقل عند الاستقبال">Less paperwork at reception</li><li data-ar="صياغة موافقة يمكن للعيادة تعديلها">Consent wording your clinic can edit</li></ul>
+</article>
+<article>
+<span class="ico-wrap"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><path d="M14 14h3M21 14v3M14 21h3M18 18h3v3"/></svg></span>
+<h3 data-ar="حلول QR للمرضى">QR solutions for patients</h3>
+<p data-ar="يمسح المريض الكود ليقرأ تعليمات ما بعد العلاج التي يعتمدها طبيب الأسنان.">Patients scan a code to read aftercare instructions approved by their dentist.</p>
+<ul><li data-ar="بطاقات QR قابلة للطباعة للعيادة">Printable QR cards for the clinic</li><li data-ar="تحديث التعليمات دون إعادة طباعة">Update instructions without reprinting</li></ul>
+</article>
+<article>
+<span class="ico-wrap"><svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11h-9l-4 4v-4H4z"/><path d="M12 8v4M10 10h4"/></svg></span>
+<h3 data-ar="أتمتة بالذكاء الاصطناعي وواتساب">AI and WhatsApp automation</h3>
+<p data-ar="تذكير بالمواعيد والمتابعة عبر واتساب، مع ردود بالذكاء الاصطناعي على الأسئلة الشائعة.">Appointment reminders and follow-ups on WhatsApp, with AI replies to common questions.</p>
+<ul><li data-ar="تُرسل بموافقة المريض فقط">Sent only with patient consent</li><li data-ar="يتولى الاستقبال المحادثة عند الحاجة">Reception takes over when needed</li></ul>
+</article>
+</div>
+</div></section>
+
+<section id="packages"><div class="wrap">
+<h2 data-ar="الباقات والأسعار">Packages and prices</h2>
+<div class="grid three">
+<div class="pack">
+<h3 data-ar="البداية">Starter</h3>
+<p class="tag" data-ar="صفحة واحدة ثنائية اللغة لعيادتك">One bilingual page for your clinic</p>
+<div class="price" data-ar="١٥٠٠ جنيه">EGP 1,500</div>
+<p class="per" data-ar="دفعة واحدة">One-time payment</p>
+<ul>
+<li data-ar="موقع من صفحة واحدة بالعربية والإنجليزية">One-page website in Arabic and English</li>
+<li data-ar="الخدمات وساعات العمل ورابط الخريطة">Services, opening hours and map link</li>
+<li data-ar="زر واتساب ونموذج تواصل">WhatsApp button and contact form</li>
+<li data-ar="تصميم للموبايل وإعداد أساسي لمحركات البحث">Mobile design and basic search setup</li>
+</ul>
+<a class="btn ghost pick" href="#contact" data-plan="0" data-ar="اختر البداية">Choose Starter</a>
+</div>
+<div class="pack best">
+<h3 data-ar="النمو">Growth</h3>
+<p class="tag" data-ar="موقع ونماذج وتعليمات QR">Website, forms and QR instructions</p>
+<div class="price" data-ar="٣٥٠٠ جنيه">EGP 3,500</div>
+<p class="per" data-ar="دفعة واحدة">One-time payment</p>
+<ul>
+<li data-ar="كل ما في البداية">Everything in Starter</li>
+<li data-ar="حتى 5 صفحات بالعربية والإنجليزية">Up to 5 pages in Arabic and English</li>
+<li data-ar="نموذج طبي واحد يملؤه المريض من هاتفه">1 medical form patients fill in on their phone</li>
+<li data-ar="حتى 5 بطاقات تعليمات بكود QR قابلة للطباعة">Up to 5 printable QR instruction cards</li>
+</ul>
+<a class="btn pick" href="#contact" data-plan="1" data-ar="اختر النمو">Choose Growth</a>
+</div>
+<div class="pack">
+<h3 data-ar="الاحترافية">Professional</h3>
+<p class="tag" data-ar="إعداد رقمي كامل مع الأتمتة">Full digital setup with automation</p>
+<div class="price" data-ar="٧٥٠٠ جنيه">EGP 7,500</div>
+<p class="per" data-ar="دفعة واحدة، يُحدد السعر قبل بدء العمل">One-time payment, fixed before work starts</p>
+<ul>
+<li data-ar="كل ما في النمو">Everything in Growth</li>
+<li data-ar="حتى 3 نماذج طبية رقمية">Up to 3 digital medical forms</li>
+<li data-ar="تأكيد المواعيد والتذكير عبر واتساب بموافقة المريض">WhatsApp appointment confirmations and reminders, with patient consent</li>
+<li data-ar="ردود ذكية على الأسئلة الشائعة، مع تحويل المحادثة للاستقبال">AI replies to common questions, with handover to reception</li>
+<li data-ar="إعداد وجلسة تدريب واحدة لفريقك">Setup and one training session for your team</li>
+</ul>
+<a class="btn ghost pick" href="#contact" data-plan="2" data-ar="اختر الاحترافية">Choose Professional</a>
+</div>
+</div>
+<p class="fine" data-ar="كل الأسعار دفعة واحدة بالجنيه المصري. رسوم الدومين والاستضافة ورسائل واتساب للأعمال تُدفع لمزوديها مباشرة، ولا تشملها هذه الأسعار.">All prices are one-time, in Egyptian pounds. Domain, hosting and WhatsApp Business messaging fees are paid directly to those providers and are not included.</p>
+</div></section>
+
+<section id="about"><div class="wrap grid two">
+<div>
+<h2 data-ar="شركة تقنية صحية للعيادات">A healthcare technology company for clinics</h2>
+<p data-ar="نبض ديجيتال شركة تقنية صحية للعيادات في مصر. نبدأ بعيادات الأسنان، ونبني الأدوات الرقمية التي تحتاجها العيادة يوميًا، ونخطط للتوسع لاحقًا في منتجات برمجية.">Nabd Digital is a healthcare technology company for clinics in Egypt. We start with dental clinics, build the digital tools a clinic uses every day, and plan to grow into software products over time.</p>
+</div>
+<ul class="principles">
+<li data-ar="محتوى يعتمده الطبيب. كل تعليمة ونموذج يراجعه طبيب العيادة قبل أن يصل للمريض.">Clinician-approved content. Every instruction and form is reviewed by the clinic before patients see it.</li>
+<li data-ar="الخصوصية من البداية. نطلب فقط ما تحتاجه الزيارة، ولا نحفظ بيانات المرضى في هذه الصفحة.">Privacy from the start. We ask only for what a visit needs, and this page stores no patient data.</li>
+<li data-ar="العربية أولًا. عربي وإنجليزي من البداية، مع تخطيط يدعم الكتابة من اليمين إلى اليسار.">Arabic first. Arabic and English from the start, with right-to-left layout built in.</li>
+</ul>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<h2 data-ar="تواصل معنا">Contact</h2>
+<p data-ar="جهّز رسالتك هنا. لا يتم حفظ أي بيانات، ولا تكتب بيانات مرضى.">Prepare your message here. Nothing is stored. Please don’t include patient details.</p>
+<form id="form">
+<label for="clinic" data-ar="اسم العيادة">Clinic name</label><input id="clinic" required>
+<label for="plan" data-ar="الباقة">Package</label>
+<select id="plan"><option data-ar="البداية">Starter</option><option data-ar="النمو" selected>Growth</option><option data-ar="الاحترافية">Professional</option></select>
+<div class="actions"><button data-ar="جهّز الرسالة">Prepare message</button></div>
+</form>
+<div id="out" aria-live="polite"></div>
+</div></section>
+</main>
+<footer><div class="wrap"><p data-ar="© ٢٠٢٦ نبض ديجيتال. موقع تجريبي.">© 2026 Nabd Digital. Demo website.</p></div></footer>
+
+<script>
+// Put your business number here later, e.g. "2010XXXXXXXX"
+const WHATSAPP = "";
+const items = [...document.querySelectorAll("[data-ar]")];
+items.forEach(e => e.dataset.en = e.textContent);
+const $ = id => document.getElementById(id);
+let ar = false;
+function setLang(value) {
+  ar = value;
+  document.documentElement.lang = ar ? "ar" : "en";
+  document.documentElement.dir = ar ? "rtl" : "ltr";
+  items.forEach(e => e.textContent = ar ? e.dataset.ar : e.dataset.en);
+  $("lang").textContent = ar ? "English" : "العربية";
+  $("out").textContent = "";
+  try { localStorage.setItem("lang", ar ? "ar" : "en"); } catch (e) {}
+}
+$("lang").onclick = () => setLang(!ar);
+try { if (localStorage.getItem("lang") === "ar") setLang(true); } catch (e) {}
+document.querySelectorAll(".pick").forEach(a => a.onclick = () => $("plan").selectedIndex = a.dataset.plan);
+$("form").onsubmit = event => {
+  event.preventDefault();
+  const clinic = $("clinic").value.trim(), plan = $("plan").selectedOptions[0].textContent;
+  const text = ar ? `مرحبًا، أنا من ${clinic} ومهتم بباقة ${plan}.` : `Hello, I’m from ${clinic} and interested in the ${plan} package.`;
+  const box = document.createElement("textarea");
+  box.readOnly = true; box.rows = 3; box.value = text;
+  $("out").replaceChildren(box);
+  if (WHATSAPP) {
+    const link = document.createElement("a");
+    link.className = "btn"; link.target = "_blank"; link.rel = "noopener";
+    link.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(text)}`;
+    link.textContent = ar ? "أرسل عبر واتساب" : "Send on WhatsApp";
+    $("out").append(link);
+  } else {
+    const note = document.createElement("p");
+    note.textContent = ar ? "نسخة تجريبية: انسخ الرسالة. لم يتم إرسال شيء." : "Demo: copy the message. Nothing has been sent.";
+    $("out").append(note);
+  }
+};
+</script>
+</body>
+</html>
